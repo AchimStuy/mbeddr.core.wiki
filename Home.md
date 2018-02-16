@@ -1,7 +1,7 @@
 # Usage Instructions
 
 1. Install mbeddr and start it a first time.
-See [http://mbeddr.com/download](http://mbeddr.com/download) for further instructions.
+See [http://mbeddr.com/download](http://mbeddr.com/download) for further instructions. I was using mbeddr 2017.2.0.
 
 2. Delete all .jars from the mbeddr.concurrency plugin as well as all jars from mbeddr.mpsutil/languages/group.preferenceform (this repository contains some changes to them).
 
