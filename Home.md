@@ -10,7 +10,7 @@ See [http://mbeddr.com/download](http://mbeddr.com/download) for further instruc
 4. Set the mbeddr.github.core.home-Path Variable (this is required for the additional Librarys;
  [http://mbeddr.com/download#distro](http://mbeddr.com/download#distro)) and exit mbeddr.
 
-5. Add the attached AdditionalLibrariesManager.xml to the mbeddr preferences (~/Library/Preferences/mbeddr/options/) on macOS.
+5. Add [AdditionalLibrariesManager.xml](files/AdditionalLibrariesManager.xml) to the mbeddr preferences (C:\Users\[User]\.mbeddr\options on Windows; ~/Library/Preferences/mbeddr/options/ on macOS).
 
 6. Start mbeddr and open this repository's code/applications/tutorial.
 

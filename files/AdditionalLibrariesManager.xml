@@ -1,0 +1,72 @@
+<application>
+  <component name="AdditionalLibrariesManager">
+    <option name="libraries">
+      <map>
+        <entry key="com.mbeddr.ext.concurrency">
+          <value>
+            <Library>
+              <option name="name" value="com.mbeddr.ext.concurrency" />
+              <option name="path" value="${mbeddr.github.core.home}/code/languages/com.mbeddr.ext/languages/com.mbeddr.ext.concurrency" />
+            </Library>
+          </value>
+        </entry>
+        <entry key="com.mbeddr.ext.concurrency.plainC">
+          <value>
+            <Library>
+              <option name="name" value="com.mbeddr.ext.concurrency.plainC" />
+              <option name="path" value="${mbeddr.github.core.home}/code/languages/com.mbeddr.ext/languages/com.mbeddr.ext.concurrency.plainC" />
+            </Library>
+          </value>
+        </entry>
+        <entry key="com.mbeddr.ext.concurrency.pthreads">
+          <value>
+            <Library>
+              <option name="name" value="com.mbeddr.ext.concurrency.pthreads" />
+              <option name="path" value="${mbeddr.github.core.home}/code/languages/com.mbeddr.ext/languages/com.mbeddr.ext.concurrency.pthreads" />
+            </Library>
+          </value>
+        </entry>
+        <entry key="com.mbeddr.mpsutil.preferenceform">
+          <value>
+            <Library>
+              <option name="name" value="com.mbeddr.mpsutil.preferenceform" />
+              <option name="path" value="${mbeddr.github.core.home}/code/languages/com.mbeddr.mpsutil/languages/com.mbeddr.mpsutil.preferenceform" />
+            </Library>
+          </value>
+        </entry>
+        <entry key="schedulability">
+          <value>
+            <Library>
+              <option name="name" value="schedulability" />
+              <option name="path" value="${mbeddr.github.core.home}/code/languages/com.mbeddr.analyses/languages/com.mbeddr.analyses.schedulability" />
+            </Library>
+          </value>
+        </entry>
+        <entry key="schedulability.mast">
+          <value>
+            <Library>
+              <option name="name" value="schedulability.mast" />
+              <option name="path" value="${mbeddr.github.core.home}/code/languages/com.mbeddr.analyses/languages/com.mbeddr.analyses.schedulability.mast" />
+            </Library>
+          </value>
+        </entry>
+        <entry key="schedulability.mast.pluginSolution">
+          <value>
+            <Library>
+              <option name="name" value="schedulability.mast.pluginSolution" />
+              <option name="path" value="${mbeddr.github.core.home}/code/languages/com.mbeddr.analyses/solutions/com.mbeddr.analyses.schedulability.mast.pluginSolution" />
+            </Library>
+          </value>
+        </entry>
+        <entry key="schedulability.pluginSolution">
+          <value>
+            <Library>
+              <option name="name" value="schedulability.pluginSolution" />
+              <option name="path" value="${mbeddr.github.core.home}/code/languages/com.mbeddr.analyses/solutions/com.mbeddr.analyses.schedulability.pluginSolution" />
+            </Library>
+          </value>
+        </entry>
+      </map>
+    </option>
+  </component>
+</application>
