@@ -6,7 +6,7 @@ See [http://mbeddr.com/download](http://mbeddr.com/download) for further instruc
 2. Set the mbeddr.github.core.home-Path Variable (this is required for the additional Librarys;
  [http://mbeddr.com/download#distro](http://mbeddr.com/download#distro)) and exit mbeddr.
 
-3. Delete all .jars from the mbeddr.concurrency plugin as well as all jars from mbeddr.mpsutil/languages/group.preferenceform (this repository contains some changes to them).
+3. Delete all .jars from the mbeddr.concurrency plugin as well as preferenceform, preferenceform-generator and preferenceform-src from mbeddr.mpsutil/languages/group.preferenceform (this repository contains some changes to them).
 
 4. Clone this repository and checkout branch "RealtimeVerification".
 
