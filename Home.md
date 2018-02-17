@@ -3,12 +3,12 @@
 1. Install mbeddr and start it a first time.
 See [http://mbeddr.com/download](http://mbeddr.com/download) for further instructions. I was using mbeddr 2017.2.0.
 
-2. Delete all .jars from the mbeddr.concurrency plugin as well as all jars from mbeddr.mpsutil/languages/group.preferenceform (this repository contains some changes to them).
-
-3. Clone this repository and checkout branch "RealtimeVerification".
-
-4. Set the mbeddr.github.core.home-Path Variable (this is required for the additional Librarys;
+2. Set the mbeddr.github.core.home-Path Variable (this is required for the additional Librarys;
  [http://mbeddr.com/download#distro](http://mbeddr.com/download#distro)) and exit mbeddr.
+
+3. Delete all .jars from the mbeddr.concurrency plugin as well as all jars from mbeddr.mpsutil/languages/group.preferenceform (this repository contains some changes to them).
+
+4. Clone this repository and checkout branch "RealtimeVerification".
 
 5. Add [AdditionalLibrariesManager.xml](files/AdditionalLibrariesManager.xml) to the mbeddr preferences (C:\Users\\\[User\]\\.mbeddr\options on Windows; ~/Library/Preferences/mbeddr/options/ on macOS).
 
