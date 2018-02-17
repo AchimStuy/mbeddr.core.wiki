@@ -14,7 +14,7 @@ See [http://mbeddr.com/download](http://mbeddr.com/download) for further instruc
 
 6. Start mbeddr and open this repository's code/applications/tutorial.
 
-7. After loading the project build the following Languages (from Modules Pool):
+7. After loading the project build the following Languages (from Modules Pool; ignore Model Checker's Errors):
 * com.mbeddr.mpsutil.preferenceform
 * com.mbeddr.ext.concurrency
 * com.mbeddr.ext.concurrency.plainC
