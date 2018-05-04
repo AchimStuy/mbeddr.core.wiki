@@ -25,8 +25,6 @@ and the following Solutions:
 * com.mbeddr.analyses.schedulability.pluginSolution
 * com.mbeddr.analyses.schedulability.mast.pluginSolution
 
-8. Download and install MAST and set the path to mast_analysis(.exe) in the mbeddr-Settings
-* Windows and Linux-Version: https://mast.unican.es/#downloading
-* macOS-Version: https://1drv.ms/u/s!AruQIuLynqaEmnN4jVENpMACg_jO
+8. Download and install MAST and set the path to mast_analysis(.exe) in the mbeddr-Settings: https://github.com/AchimStuy/MAST/releases
 
 9. Right click on any Schedulespecification (for example tutorial.examples.mbeddr.tutorial.main.analyses.schedulability.TwoCyclicTasks) and select "MAST Schedulability Analysis".
