@@ -1,7 +1,7 @@
 # Usage Instructions
 
 1. Install mbeddr and start it a first time.
-See [http://mbeddr.com/download](http://mbeddr.com/download) for further instructions. I was using mbeddr 2017.2.0.
+See [http://mbeddr.com/download](http://mbeddr.com/download) for further instructions. I was using mbeddr 2017.2.0 with MPS 2017.2.3.
 
 2. Set the mbeddr.github.core.home-Path Variable (this is required for the additional Librarys;
  [http://mbeddr.com/download#distro](http://mbeddr.com/download#distro)) and exit mbeddr.
